@@ -1,6 +1,16 @@
 # Inclusion and Student Support
 
-A resource hub for additional educational needs (AEN), special educational needs (SEN), and inclusive teaching practice.
+Start with the difficulty and the need.
+
+[Open the Educational Needs cover gallery](https://ronandownes.github.io/educational-needs/) · [Home](https://ronandownes.github.io/)
+
+## Classroom resources
+
+- **Autism:** [Department of Education good practice guidance](https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1) · [NCSE companion resources](https://www.ncse.ie/school-leaders/resources-for-school-leaders/autism-good-practice-guidance-for-schools/).
+- **Dyslexia:** [How Teachers Can Help](https://dyslexia.ie/info-hub/how-teachers-can-help/) · [Dyslexia Ireland training for teachers](https://dyslexia.ie/courses/teachers/).
+- **Behaviour:** [NCSE Relate](https://www.ncse.ie/school-leaders/resources-for-school-leaders/relate/), guidance on understanding behaviour and supporting regulation.
+- **Support Plans:** [Student Support File Guidelines](https://ncse.ie/wp-content/uploads/2022/04/Student-Support-File-Guidelines.pdf).
+- **School resources:** [St Caimin’s SEN page](https://www.saintcaimins.ie/sen) · [SEN Padlet](https://padlet.com/SharonBulfin/sen-support-padlet-dypl6ip5bsy56crs) · [Inclusion interview cards](https://ronandownes.github.io/competencies/#/inclusion).
 
 ## Special classes in mainstream schools
 
