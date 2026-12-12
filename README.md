@@ -12,6 +12,10 @@ Start with the difficulty and the need.
 - **Support Plans:** [Student Support File Guidelines](https://ncse.ie/wp-content/uploads/2022/04/Student-Support-File-Guidelines.pdf).
 - **School resources:** [St Caimin’s SEN page](https://www.saintcaimins.ie/sen) · [SEN Padlet](https://padlet.com/SharonBulfin/sen-support-padlet-dypl6ip5bsy56crs) · [Inclusion interview cards](https://ronandownes.github.io/competencies/#/inclusion).
 
+## English as an Additional Language (EAL)
+
+- [CEFR Companion Volume (2020) — practical guide, original PDF and materials design checklist](https://ronandownes.github.io/aen/eal.html). Council of Europe educational framework; use it to identify language barriers, scaffold access and distinguish subject understanding from English proficiency. The source is linked rather than copied.
+
 ## Special classes in mainstream schools
 
 - **NCSE · revised 2024:** [*Guidelines for Setting Up and Organising Special Classes* — view the official cover](https://ronandownes.github.io/policy/special-classes.html) · [Publisher PDF](https://ncseproductionsa.blob.core.windows.net/assets/2025/11/NCSE-Guidelines-for-Setting-Up-and-Organising-Special-Classes-2024-ENG.pdf#page=1). Start with printed page 2 for where special classes fit, and page 14 for good practice.
